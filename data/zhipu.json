@@ -563,5 +563,54 @@
     ],
     "confidence": "medium",
     "auto_detected": true
+  },
+  {
+    "id": "zhipu-glm-5-4",
+    "lab_id": "zhipu",
+    "model_name": "GLM 5.4",
+    "api_model_id": "glm-5.4",
+    "family": "GLM",
+    "version": "5.4",
+    "tier": "flagship",
+    "tier_label": "5.4",
+    "modality_primary": "multimodal",
+    "capabilities": [
+      "reasoning",
+      "vision",
+      "tool-use",
+      "long-context"
+    ],
+    "release_type": "point-update",
+    "availability": [
+      "api",
+      "open-weights"
+    ],
+    "open_weights": true,
+    "license": null,
+    "params_total_b": null,
+    "params_active_b": null,
+    "context_window_k": 1000,
+    "price_input_per_m": 1.4,
+    "price_output_per_m": 4.4,
+    "release_date": "2026-12-02",
+    "release_time_utc": "04:47",
+    "release_datetime_utc": "2026-12-02T04:47:00Z",
+    "time_confidence": "approximate",
+    "day_of_week": "Wednesday",
+    "iso_week": 49,
+    "days_since_prev_lab_release": 30,
+    "days_since_prev_same_tier": 30,
+    "announcement_channel": "docs-changelog",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": "zhipu-glm-5-3-flashx-legal",
+    "notable_benchmarks": {},
+    "summary": "GLM-5.4 is Z.ai's first flagship model with native vision capabilities, featuring Z.ai's first Loop Transformer architecture with enhanced reasoning and generalized coding capabilities.",
+    "sources": [
+      "https://openrouter.ai/z-ai/glm-5.4"
+    ],
+    "confidence": "medium",
+    "auto_detected": true
   }
 ]
