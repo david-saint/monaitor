@@ -1898,5 +1898,55 @@
     ],
     "confidence": "medium",
     "auto_detected": true
+  },
+  {
+    "id": "alibaba-qwen4-35b-a3b",
+    "lab_id": "alibaba",
+    "model_name": "Qwen4 35B A3B",
+    "api_model_id": "qwen4-35b-a3b",
+    "family": "Qwen",
+    "version": "4",
+    "tier": "open-weights-small",
+    "tier_label": "4 35B A3B",
+    "modality_primary": "multimodal",
+    "capabilities": [
+      "reasoning",
+      "vision",
+      "tool-use",
+      "long-context"
+    ],
+    "release_type": "major-version",
+    "availability": [
+      "api",
+      "open-weights"
+    ],
+    "open_weights": true,
+    "license": "apache-2.0",
+    "params_total_b": 35,
+    "params_active_b": 3,
+    "context_window_k": 1000,
+    "price_input_per_m": 0.06,
+    "price_output_per_m": 0.36,
+    "release_date": "2026-12-04",
+    "release_time_utc": "02:21",
+    "release_datetime_utc": "2026-12-04T02:21:00Z",
+    "time_confidence": "approximate",
+    "day_of_week": "Friday",
+    "iso_week": 49,
+    "days_since_prev_lab_release": 18,
+    "days_since_prev_same_tier": 277,
+    "announcement_channel": "docs-changelog",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": "alibaba-qwen3-5-9b-4b-2b-0-8b",
+    "notable_benchmarks": {},
+    "summary": "Qwen4-35B-A3B is an open-weight multimodal model from Alibaba's Qwen team, built on the same architecture as Qwen4 Max.",
+    "sources": [
+      "https://openrouter.ai/qwen/qwen4-35b-a3b",
+      "https://huggingface.co/Qwen/Qwen4-35B-A3B"
+    ],
+    "confidence": "medium",
+    "auto_detected": true
   }
 ]
