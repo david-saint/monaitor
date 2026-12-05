@@ -2372,5 +2372,49 @@
     ],
     "confidence": "low",
     "auto_detected": true
+  },
+  {
+    "id": "google-medgemma-2",
+    "lab_id": "google",
+    "model_name": "medgemma-2",
+    "api_model_id": null,
+    "family": "medgemma",
+    "version": "2",
+    "tier": "flagship",
+    "tier_label": "2",
+    "modality_primary": "multimodal",
+    "capabilities": [],
+    "release_type": "open-weights",
+    "availability": [
+      "open-weights"
+    ],
+    "open_weights": true,
+    "license": null,
+    "params_total_b": null,
+    "params_active_b": null,
+    "context_window_k": null,
+    "price_input_per_m": null,
+    "price_output_per_m": null,
+    "release_date": "2026-12-01",
+    "release_time_utc": null,
+    "release_datetime_utc": "2026-12-01T00:00:00Z",
+    "time_confidence": "unknown",
+    "day_of_week": "Tuesday",
+    "iso_week": 49,
+    "days_since_prev_lab_release": 0,
+    "days_since_prev_same_tier": 0,
+    "announcement_channel": "huggingface",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": "google-medgemma-2",
+    "notable_benchmarks": {},
+    "summary": "medgemma-2 — auto-detected on Hugging Face; details pending review.",
+    "sources": [
+      "https://huggingface.co/google/medgemma-2-26B-A4B-it",
+      "https://huggingface.co/google/medgemma-2-E4B-it"
+    ],
+    "confidence": "low",
+    "auto_detected": true
   }
 ]
