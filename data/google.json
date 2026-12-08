@@ -2504,5 +2504,53 @@
     ],
     "confidence": "low",
     "auto_detected": true
+  },
+  {
+    "id": "google-nano-banana-3",
+    "lab_id": "google",
+    "model_name": "Nano Banana 3",
+    "api_model_id": "gemini-nano-banana-3",
+    "family": "Nano",
+    "version": "3",
+    "tier": "fast",
+    "tier_label": "Nano",
+    "modality_primary": "multimodal",
+    "capabilities": [
+      "reasoning",
+      "vision",
+      "tool-use",
+      "image-out"
+    ],
+    "release_type": "new-model",
+    "availability": [
+      "api"
+    ],
+    "open_weights": false,
+    "license": null,
+    "params_total_b": null,
+    "params_active_b": null,
+    "context_window_k": 128,
+    "price_input_per_m": 1.5,
+    "price_output_per_m": 7.5,
+    "release_date": "2026-12-08",
+    "release_time_utc": "17:02",
+    "release_datetime_utc": "2026-12-08T17:02:00Z",
+    "time_confidence": "approximate",
+    "day_of_week": "Tuesday",
+    "iso_week": 50,
+    "days_since_prev_lab_release": 7,
+    "days_since_prev_same_tier": 33,
+    "announcement_channel": "docs-changelog",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": null,
+    "notable_benchmarks": {},
+    "summary": "Nano Banana 3 (Gemini Nano Banana 3) is Google's image generation and editing model, succeeding Nano Banana 2.1.",
+    "sources": [
+      "https://openrouter.ai/google/gemini-nano-banana-3"
+    ],
+    "confidence": "medium",
+    "auto_detected": true
   }
 ]
