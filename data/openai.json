@@ -2226,5 +2226,54 @@
     ],
     "confidence": "medium",
     "auto_detected": true
+  },
+  {
+    "id": "openai-gpt-6-3-astra",
+    "lab_id": "openai",
+    "model_name": "GPT-6.3 Astra",
+    "api_model_id": "gpt-6.3-astra",
+    "family": "GPT",
+    "version": "6.3",
+    "tier": "flagship",
+    "tier_label": "6.3 Astra",
+    "modality_primary": "multimodal",
+    "capabilities": [
+      "reasoning",
+      "vision",
+      "tool-use",
+      "long-context",
+      "audio-in"
+    ],
+    "release_type": "point-update",
+    "availability": [
+      "api"
+    ],
+    "open_weights": false,
+    "license": null,
+    "params_total_b": null,
+    "params_active_b": null,
+    "context_window_k": 1050,
+    "price_input_per_m": 8,
+    "price_output_per_m": 40,
+    "release_date": "2026-12-11",
+    "release_time_utc": "13:42",
+    "release_datetime_utc": "2026-12-11T13:42:00Z",
+    "time_confidence": "approximate",
+    "day_of_week": "Friday",
+    "iso_week": 50,
+    "days_since_prev_lab_release": 24,
+    "days_since_prev_same_tier": 24,
+    "announcement_channel": "docs-changelog",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": "openai-gpt-6-2-astra-pro",
+    "notable_benchmarks": {},
+    "summary": "GPT-6.3 Astra is the flagship model in the GPT-6.3 series from OpenAI, built for the hardest work.",
+    "sources": [
+      "https://openrouter.ai/openai/gpt-6.3-astra"
+    ],
+    "confidence": "medium",
+    "auto_detected": true
   }
 ]
