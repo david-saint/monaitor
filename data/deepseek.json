@@ -364,5 +364,48 @@
       "https://x.com/deepseek_ai/status/2111375640717033777"
     ],
     "confidence": "high"
+  },
+  {
+    "id": "deepseek-deepseek-v4-1-flash-1214",
+    "lab_id": "deepseek",
+    "model_name": "DeepSeek-V4.1-Flash-1214",
+    "api_model_id": null,
+    "family": "DeepSeek",
+    "version": "4.1",
+    "tier": "fast",
+    "tier_label": "Flash",
+    "modality_primary": "multimodal",
+    "capabilities": [],
+    "release_type": "open-weights",
+    "availability": [
+      "open-weights"
+    ],
+    "open_weights": true,
+    "license": "mit",
+    "params_total_b": null,
+    "params_active_b": null,
+    "context_window_k": null,
+    "price_input_per_m": null,
+    "price_output_per_m": null,
+    "release_date": "2026-12-12",
+    "release_time_utc": null,
+    "release_datetime_utc": "2026-12-12T00:00:00Z",
+    "time_confidence": "unknown",
+    "day_of_week": "Saturday",
+    "iso_week": 50,
+    "days_since_prev_lab_release": 56,
+    "days_since_prev_same_tier": 56,
+    "announcement_channel": "huggingface",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": null,
+    "notable_benchmarks": {},
+    "summary": "DeepSeek-V4.1-Flash-1214 — auto-detected on Hugging Face; details pending review.",
+    "sources": [
+      "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214"
+    ],
+    "confidence": "low",
+    "auto_detected": true
   }
 ]
