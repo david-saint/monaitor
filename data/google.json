@@ -2552,5 +2552,52 @@
     ],
     "confidence": "medium",
     "auto_detected": true
+  },
+  {
+    "id": "google-lyria-4",
+    "lab_id": "google",
+    "model_name": "Lyria 4",
+    "api_model_id": "lyria-4",
+    "family": "Lyria",
+    "version": "4",
+    "tier": "flagship",
+    "tier_label": "4",
+    "modality_primary": "multimodal",
+    "capabilities": [
+      "long-context",
+      "audio-in",
+      "audio-out"
+    ],
+    "release_type": "new-model",
+    "availability": [
+      "api"
+    ],
+    "open_weights": false,
+    "license": null,
+    "params_total_b": null,
+    "params_active_b": null,
+    "context_window_k": 1000,
+    "price_input_per_m": 0,
+    "price_output_per_m": 0,
+    "release_date": "2026-12-15",
+    "release_time_utc": "23:07",
+    "release_datetime_utc": "2026-12-15T23:07:00Z",
+    "time_confidence": "approximate",
+    "day_of_week": "Tuesday",
+    "iso_week": 51,
+    "days_since_prev_lab_release": 7,
+    "days_since_prev_same_tier": 14,
+    "announcement_channel": "docs-changelog",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": null,
+    "notable_benchmarks": {},
+    "summary": "Full-length songs are priced at $0.10 per song.",
+    "sources": [
+      "https://openrouter.ai/google/lyria-4"
+    ],
+    "confidence": "medium",
+    "auto_detected": true
   }
 ]
