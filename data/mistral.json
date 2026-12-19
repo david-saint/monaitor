@@ -822,9 +822,10 @@
     ],
     "release_type": "new-model",
     "availability": [
-      "api"
+      "api",
+      "open-weights"
     ],
-    "open_weights": false,
+    "open_weights": true,
     "license": null,
     "params_total_b": null,
     "params_active_b": null,
@@ -847,7 +848,8 @@
     "notable_benchmarks": {},
     "summary": "Mistral 5 Flash aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads.",
     "sources": [
-      "https://openrouter.ai/mistralai/mistral-5-flash"
+      "https://openrouter.ai/mistralai/mistral-5-flash",
+      "https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview"
     ],
     "confidence": "medium",
     "auto_detected": true
@@ -870,9 +872,10 @@
     ],
     "release_type": "new-model",
     "availability": [
-      "api"
+      "api",
+      "open-weights"
     ],
-    "open_weights": false,
+    "open_weights": true,
     "license": null,
     "params_total_b": null,
     "params_active_b": null,
@@ -895,7 +898,8 @@
     "notable_benchmarks": {},
     "summary": "Mistral 5 Nano aka NemoChonk is a frontier multimodal (text and image input) model from Mistral AI built for reasoning, coding, and agentic workloads in latency-sensitive scenarios.",
     "sources": [
-      "https://openrouter.ai/mistralai/mistral-5-nano"
+      "https://openrouter.ai/mistralai/mistral-5-nano",
+      "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview"
     ],
     "confidence": "medium",
     "auto_detected": true

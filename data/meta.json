@@ -707,5 +707,53 @@
     ],
     "confidence": "medium",
     "auto_detected": true
+  },
+  {
+    "id": "meta-muse-glimmer-1-5",
+    "lab_id": "meta",
+    "model_name": "Muse Glimmer 1.5",
+    "api_model_id": "muse-glimmer-1.5",
+    "family": "Muse",
+    "version": "1.5",
+    "tier": "flagship",
+    "tier_label": "Glimmer 1.5",
+    "modality_primary": "multimodal",
+    "capabilities": [
+      "reasoning",
+      "vision",
+      "long-context"
+    ],
+    "release_type": "new-model",
+    "availability": [
+      "api",
+      "open-weights"
+    ],
+    "open_weights": true,
+    "license": null,
+    "params_total_b": null,
+    "params_active_b": null,
+    "context_window_k": 1000,
+    "price_input_per_m": 0.3,
+    "price_output_per_m": 1.2,
+    "release_date": "2026-12-18",
+    "release_time_utc": "21:52",
+    "release_datetime_utc": "2026-12-18T21:52:00Z",
+    "time_confidence": "approximate",
+    "day_of_week": "Friday",
+    "iso_week": 51,
+    "days_since_prev_lab_release": 39,
+    "days_since_prev_same_tier": 39,
+    "announcement_channel": "docs-changelog",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": "meta-muse-ember",
+    "notable_benchmarks": {},
+    "summary": "Muse Glimmer 1.5 is a 30B dense, open-weight multimodal model from Meta Superintelligence Labs, built for agentic and coding workflows that run locally on a single consumer GPU.",
+    "sources": [
+      "https://openrouter.ai/meta/muse-glimmer-1.5"
+    ],
+    "confidence": "medium",
+    "auto_detected": true
   }
 ]
