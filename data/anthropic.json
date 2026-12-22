@@ -736,5 +736,101 @@
     ],
     "confidence": "medium",
     "auto_detected": true
+  },
+  {
+    "id": "anthropic-claude-sonnet-5-6",
+    "lab_id": "anthropic",
+    "model_name": "Claude Sonnet 5.6",
+    "api_model_id": "claude-sonnet-5.6",
+    "family": "Claude",
+    "version": "5.6",
+    "tier": "mid",
+    "tier_label": "Sonnet",
+    "modality_primary": "multimodal",
+    "capabilities": [
+      "reasoning",
+      "vision",
+      "tool-use",
+      "long-context"
+    ],
+    "release_type": "point-update",
+    "availability": [
+      "api"
+    ],
+    "open_weights": false,
+    "license": null,
+    "params_total_b": null,
+    "params_active_b": null,
+    "context_window_k": 1000,
+    "price_input_per_m": 2,
+    "price_output_per_m": 10,
+    "release_date": "2026-12-21",
+    "release_time_utc": "18:22",
+    "release_datetime_utc": "2026-12-21T18:22:00Z",
+    "time_confidence": "approximate",
+    "day_of_week": "Monday",
+    "iso_week": 52,
+    "days_since_prev_lab_release": 42,
+    "days_since_prev_same_tier": 84,
+    "announcement_channel": "docs-changelog",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": "anthropic-claude-sonnet-5-5",
+    "notable_benchmarks": {},
+    "summary": "Claude Sonnet 5.6 is Anthropic's Sonnet-class model for high-volume coding, agentic, and everyday knowledge work, succeeding Claude Sonnet 5.5 at the same per-token price.",
+    "sources": [
+      "https://openrouter.ai/anthropic/claude-sonnet-5.6"
+    ],
+    "confidence": "medium",
+    "auto_detected": true
+  },
+  {
+    "id": "anthropic-claude-opus-5-6",
+    "lab_id": "anthropic",
+    "model_name": "Claude Opus 5.6",
+    "api_model_id": "claude-opus-5.6",
+    "family": "Claude",
+    "version": "5.6",
+    "tier": "flagship",
+    "tier_label": "Opus",
+    "modality_primary": "multimodal",
+    "capabilities": [
+      "reasoning",
+      "vision",
+      "tool-use",
+      "long-context"
+    ],
+    "release_type": "point-update",
+    "availability": [
+      "api"
+    ],
+    "open_weights": false,
+    "license": null,
+    "params_total_b": null,
+    "params_active_b": null,
+    "context_window_k": 1000,
+    "price_input_per_m": 4,
+    "price_output_per_m": 20,
+    "release_date": "2026-12-21",
+    "release_time_utc": "18:22",
+    "release_datetime_utc": "2026-12-21T18:22:00Z",
+    "time_confidence": "approximate",
+    "day_of_week": "Monday",
+    "iso_week": 52,
+    "days_since_prev_lab_release": 0,
+    "days_since_prev_same_tier": 42,
+    "announcement_channel": "docs-changelog",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": "anthropic-claude-fable-5-2",
+    "notable_benchmarks": {},
+    "summary": "Claude Opus 5.6 is Anthropic's flagship model for demanding reasoning, coding, and long-horizon agentic work, succeeding Claude Opus 5.5 at the same price.",
+    "sources": [
+      "https://openrouter.ai/anthropic/claude-opus-5.6"
+    ],
+    "confidence": "medium",
+    "auto_detected": true
   }
 ]
