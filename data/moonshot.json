@@ -262,5 +262,53 @@
     ],
     "confidence": "medium",
     "auto_detected": true
+  },
+  {
+    "id": "moonshot-kimi-k3-2-flash",
+    "lab_id": "moonshot",
+    "model_name": "Kimi K3.2 Flash",
+    "api_model_id": "kimi-k3.2-flash",
+    "family": "Kimi",
+    "version": "3.2",
+    "tier": "fast",
+    "tier_label": "Flash",
+    "modality_primary": "multimodal",
+    "capabilities": [
+      "reasoning",
+      "vision",
+      "tool-use",
+      "long-context"
+    ],
+    "release_type": "new-model",
+    "availability": [
+      "api"
+    ],
+    "open_weights": false,
+    "license": null,
+    "params_total_b": null,
+    "params_active_b": null,
+    "context_window_k": 1000,
+    "price_input_per_m": 0.3,
+    "price_output_per_m": 1.2,
+    "release_date": "2026-12-25",
+    "release_time_utc": "13:57",
+    "release_datetime_utc": "2026-12-25T13:57:00Z",
+    "time_confidence": "approximate",
+    "day_of_week": "Friday",
+    "iso_week": 52,
+    "days_since_prev_lab_release": 63,
+    "days_since_prev_same_tier": null,
+    "announcement_channel": "docs-changelog",
+    "event": null,
+    "pre_release_signals": [],
+    "codename": null,
+    "predecessor_id": null,
+    "notable_benchmarks": {},
+    "summary": "Kimi K3.2 Flash is a fast, cost-efficient multimodal reasoning model from Moonshot AI, and the first Flash tier in the Kimi family.",
+    "sources": [
+      "https://openrouter.ai/moonshotai/kimi-k3.2-flash"
+    ],
+    "confidence": "medium",
+    "auto_detected": true
   }
 ]
